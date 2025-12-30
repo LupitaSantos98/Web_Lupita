@@ -1,0 +1,83 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+#headletter{
+    font-size: 15px;
+    color: black; 
+    
+}
+
+
+
+nav{
+    padding: 20px;
+    position: relative;
+    background-color: rgb(255, 0, 119);
+    color: white;
+    height: 50px;
+    font-size: 15px;
+}
+
+header{
+    position: absolute; 
+    left: 5%; 
+    top: 5%;
+}
+
+
+
+nav ul li{
+    display: inline-block;
+    
+}
+
+.nav{
+    position: absolute;
+    left: 25%;
+    bottom: 5%;
+    top: 5%;
+
+}
+
+h1{
+    text-align: center;
+    color: rgb(255, 0, 119);
+    margin-top: 70px;
+}
+
+p{
+    color: black;
+    font-size: 30px;
+    text-align: center;
+}
+
+.yo{
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+    display: block;
+}
+
+.youtube{
+    color: black;
+    text-decoration: none;
+}
+
+.youtube:hover{
+    color: teal;
+}
+
+iframe{
+    display: block;
+    width: 560px;
+    height: 315px;
+    margin: 30px;
+}
+
+
+
+

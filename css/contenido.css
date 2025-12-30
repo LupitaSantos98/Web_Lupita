@@ -1,0 +1,22 @@
+section{
+    border: 5px solid #000;
+    width: 200px;
+    height: 500px;
+    box-sizing: border-box;
+    position: relative; /*Pone la posición del objeto como referencia para el acomodo de otro objeto*/
+}
+
+.container{
+    background: #09f;
+    width: 100px;
+    height: 100px;
+    position: fixed;
+    left: 0;
+    z-index: 2;
+  
+}
+
+body{
+    background: rgb(188, 228, 255);
+}
+
